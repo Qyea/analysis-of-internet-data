@@ -5,8 +5,8 @@
 графовый анализ, частотность тем. Минимум 4 типа визуализации: временной ряд,
 распределение тональности, облако слов, граф сети, география (по регионам).
 
-Развёртывание вне песочницы: загрузить папку проекта в репозиторий и подключить
-в Streamlit Community Cloud (https://share.streamlit.io) или Render.
+Дашборд задеплоен и доступно по ссылке:
+https://analysis-of-internet-data-6wt6nn5mtoh8rtjerfml7y.streamlit.app/
 """
 
 from __future__ import annotations
