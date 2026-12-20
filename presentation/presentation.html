@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Итоговый проект: дашборд мониторинга бренда NovaPay</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #e2e8f0; }
+  .deck { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+  .slide { position: absolute; inset: 0; display: none; flex-direction: column;
+           justify-content: center; padding: 6vh 7vw; }
+  .slide.active { display: flex; }
+  .kicker { text-transform: uppercase; letter-spacing: 2px; font-size: 13px; color: #38bdf8; margin-bottom: 14px; }
+  h1 { font-size: 52px; line-height: 1.1; color: #fff; }
+  h2 { font-size: 38px; color: #fff; margin-bottom: 22px; }
+  p, li { font-size: 20px; line-height: 1.55; color: #cbd5e1; }
+  ul { margin-left: 22px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 18px; }
+  .card { background: #1e293b; border-radius: 12px; padding: 20px; border-left: 4px solid #38bdf8; }
+  .card h3 { color: #7dd3fc; font-size: 18px; margin-bottom: 8px; }
+  .metric { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 24px; }
+  .metric div { background:#1e293b; border-radius:10px; padding:16px; text-align:center; }
+  .metric b { display:block; font-size:30px; color:#38bdf8; }
+  .metric span { font-size:14px; color:#94a3b8; }
+  .controls { position: fixed; bottom: 22px; right: 26px; z-index: 10; color:#64748b; font-size:14px; }
+  .controls button { background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:8px;
+                     padding:8px 14px; margin-left:6px; cursor:pointer; font-size:15px; }
+  a { color:#7dd3fc; }
+  code { background:#0b1220; padding:1px 6px; border-radius:4px; color:#a5f3fc; font-size:0.9em; }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <section class="slide active">
+    <div class="kicker">Итоговый проект · Модуль 4 · Анализ интернет-данных</div>
+    <h1>Дашборд мониторинга бренда NovaPay</h1>
+    <p style="margin-top:16px;font-size:22px;">Интеграция методов курса в единый интерактивный аналитический продукт</p>
+    <p style="margin-top:26px;color:#94a3b8;">Streamlit + Plotly · 5 типов визуализации · 4 метода анализа</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Методология</div>
+    <h2>Тема и данные</h2>
+    <ul>
+      <li><b>Тема:</b> мониторинг бренда «NovaPay» (сентябрь–октябрь 2026).</li>
+      <li><b>3 источника:</b> социальные сети, новости, отзывы — объединены в 6878 упоминаний.</li>
+      <li><b>Дополнительно:</b> сеть аккаунтов (50 узлов, 71 ребро) для графового анализа.</li>
+      <li><b>Контекст:</b> корпус сгенерирован для лабораторной работы (реальный сбор офлайн недоступен), структура воспроизводит типовую динамику обсуждения бренда.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Методы анализа</div>
+    <h2>4 метода курса</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Sentiment analysis</h3>Лексиконная модель тональности каждого упоминания; распределение и охват.</div>
+      <div class="card"><h3>2. Временной ряд + аномалии</h3>Дневной ряд негатива; Z-score в скользящем окне выделяет день инцидента.</div>
+      <div class="card"><h3>3. Графовый анализ</h3>Сеть аккаунтов: PageRank (влиятельные), сообщества Louvain.</div>
+      <div class="card"><h3>4. Частотность тем</h3>Топ-ключевые слова и облако слов для мониторинга трендов.</div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Ключевые метрики</div>
+    <h2>KPI дашборда</h2>
+    <div class="metric">
+      <div><b>6 878</b><span>упоминаний</span></div>
+      <div><b>33%</b><span>позитивных</span></div>
+      <div><b>18%</b><span>негативных</span></div>
+      <div><b>547 тыс.</b><span>охват (reach)</span></div>
+    </div>
+    <p style="margin-top:26px;">Доля негатива 18% — заметный уровень, требующий мониторинга; Z-score выделил день резкого роста негатива (инфоповод).</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Инсайт 1 · Временной ряд</div>
+    <h2>Динамика и детекция аномалий</h2>
+    <p>Дневной ряд негативных упоминаний со скользящим Z-score выделил <b>1 день с аномально высоким негативом</b> — совпадает с заложенным инфоповодом (сбой).</p>
+    <p style="margin-top:16px;">В дашборде фильтры по дате/источнику/тональности позволяют быстро локализовать такие всплески и реагировать.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Инсайт 2 · Граф</div>
+    <h2>Влиятельные аккаунты</h2>
+    <p>PageRank по сети аккаунтов выделяет <b>медиа-хабы и инфлюенсеров</b> — ключевые узлы распространения информации о бренде.</p>
+    <p style="margin-top:16px;">Louvain обнаруживает сообщества; в дашборде граф раскрашен по сообществам, размер узла — PageRank.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Инсайт 3 · Темы</div>
+    <h2>Ключевые темы обсуждения</h2>
+    <ul>
+      <li>Тарифы, обновление, мобильное приложение — ядро позитива.</li>
+      <li>Сбой в приложении, задержки — драйверы негатива.</li>
+      <li>Кешбэк и бонусы — конкурентное преимущество.</li>
+    </ul>
+    <p style="margin-top:18px;">Облако слов и топ-тем дают оперативную картину повестки вокруг бренда.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Продукт</div>
+    <h2>Интерактивный дашборд (Streamlit)</h2>
+    <ul>
+      <li><b>5 типов визуализации:</b> временной ряд, распределение тональности (donut), облако слов, граф сети, география по регионам.</li>
+      <li><b>Интерактивные фильтры:</b> период, источник, тональность.</li>
+      <li><b>KPI-карточки</b> и детекция аномалий в реальном времени.</li>
+      <li>Код: <code>app.py</code>, модули <code>src/</code>.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Развёртывание</div>
+    <h2>Публичный хостинг</h2>
+    <p>Запуск вне песочницы (требует учётной записи и сети):</p>
+    <ul>
+      <li>Загрузить проект в Git-репозиторий.</li>
+      <li>Подключить в <b>Streamlit Community Cloud</b> (<code>share.streamlit.io</code>) или <b>Render</b>.</li>
+      <li>Команда запуска: <code>streamlit run app.py</code>.</li>
+    </ul>
+    <p style="margin-top:16px;color:#94a3b8;">В среде выполнения деплой недоступен (нет учётных данных/сети) — ссылка требует ручного развёртывания.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Заключение</div>
+    <h2>Итоги и ограничения</h2>
+    <ul>
+      <li>Методы курса объединены в единый интерактивный продукт (≥4 метода, ≥4 визуализации).</li>
+      <li>Бизнес-инсайты: мониторинг тональности, детекция всплесков, влияние ключевых аккаунтов.</li>
+      <li><b>Ограничения:</b> синтетические данные; офлайн-метрики; развёртывание и публичная ссылка — на внешнем хостинге.</li>
+    </ul>
+  </section>
+
+</div>
+<div class="controls">
+  <span id="page">1 / 10</span>
+  <button onclick="move(-1)">←</button>
+  <button onclick="move(1)">→</button>
+</div>
+<script>
+  var slides = document.querySelectorAll('.slide');
+  var idx = 0;
+  function show() {
+    slides.forEach(function(s,i){ s.classList.toggle('active', i===idx); });
+    document.getElementById('page').textContent = (idx+1) + ' / ' + slides.length;
+  }
+  function move(d) {
+    idx = Math.max(0, Math.min(slides.length-1, idx+d)); show();
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.key==='ArrowRight'||e.key===' ') move(1);
+    if (e.key==='ArrowLeft') move(-1);
+  });
+  show();
+</script>
+</body>
+</html>

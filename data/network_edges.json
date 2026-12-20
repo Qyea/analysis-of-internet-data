@@ -1,0 +1,357 @@
+[
+  {
+    "source": "media_1",
+    "target": "media_2",
+    "weight": 8
+  },
+  {
+    "source": "media_1",
+    "target": "media_3",
+    "weight": 4
+  },
+  {
+    "source": "media_1",
+    "target": "influencer_1",
+    "weight": 5
+  },
+  {
+    "source": "media_1",
+    "target": "influencer_2",
+    "weight": 7
+  },
+  {
+    "source": "media_1",
+    "target": "influencer_3",
+    "weight": 7
+  },
+  {
+    "source": "media_1",
+    "target": "influencer_4",
+    "weight": 4
+  },
+  {
+    "source": "media_2",
+    "target": "media_3",
+    "weight": 10
+  },
+  {
+    "source": "media_2",
+    "target": "influencer_1",
+    "weight": 5
+  },
+  {
+    "source": "media_2",
+    "target": "influencer_2",
+    "weight": 5
+  },
+  {
+    "source": "media_2",
+    "target": "influencer_3",
+    "weight": 8
+  },
+  {
+    "source": "media_2",
+    "target": "influencer_4",
+    "weight": 10
+  },
+  {
+    "source": "media_3",
+    "target": "influencer_1",
+    "weight": 3
+  },
+  {
+    "source": "media_3",
+    "target": "influencer_2",
+    "weight": 9
+  },
+  {
+    "source": "media_3",
+    "target": "influencer_3",
+    "weight": 6
+  },
+  {
+    "source": "media_3",
+    "target": "influencer_4",
+    "weight": 4
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_7",
+    "weight": 4
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_18",
+    "weight": 4
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_39",
+    "weight": 3
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_19",
+    "weight": 1
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_12",
+    "weight": 1
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_25",
+    "weight": 3
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_14",
+    "weight": 2
+  },
+  {
+    "source": "influencer_1",
+    "target": "user_1",
+    "weight": 1
+  },
+  {
+    "source": "influencer_2",
+    "target": "user_35",
+    "weight": 2
+  },
+  {
+    "source": "influencer_2",
+    "target": "user_24",
+    "weight": 2
+  },
+  {
+    "source": "influencer_2",
+    "target": "user_34",
+    "weight": 3
+  },
+  {
+    "source": "influencer_2",
+    "target": "user_27",
+    "weight": 3
+  },
+  {
+    "source": "influencer_3",
+    "target": "user_30",
+    "weight": 4
+  },
+  {
+    "source": "influencer_3",
+    "target": "user_18",
+    "weight": 4
+  },
+  {
+    "source": "influencer_3",
+    "target": "user_32",
+    "weight": 3
+  },
+  {
+    "source": "influencer_3",
+    "target": "user_6",
+    "weight": 4
+  },
+  {
+    "source": "influencer_4",
+    "target": "user_21",
+    "weight": 4
+  },
+  {
+    "source": "influencer_4",
+    "target": "user_27",
+    "weight": 1
+  },
+  {
+    "source": "influencer_4",
+    "target": "user_38",
+    "weight": 4
+  },
+  {
+    "source": "influencer_4",
+    "target": "user_22",
+    "weight": 1
+  },
+  {
+    "source": "influencer_4",
+    "target": "user_34",
+    "weight": 2
+  },
+  {
+    "source": "influencer_5",
+    "target": "user_28",
+    "weight": 3
+  },
+  {
+    "source": "influencer_5",
+    "target": "user_7",
+    "weight": 3
+  },
+  {
+    "source": "influencer_5",
+    "target": "user_23",
+    "weight": 3
+  },
+  {
+    "source": "influencer_5",
+    "target": "user_14",
+    "weight": 4
+  },
+  {
+    "source": "influencer_5",
+    "target": "user_32",
+    "weight": 2
+  },
+  {
+    "source": "influencer_6",
+    "target": "user_33",
+    "weight": 1
+  },
+  {
+    "source": "influencer_6",
+    "target": "user_8",
+    "weight": 3
+  },
+  {
+    "source": "influencer_6",
+    "target": "user_7",
+    "weight": 4
+  },
+  {
+    "source": "influencer_6",
+    "target": "user_15",
+    "weight": 1
+  },
+  {
+    "source": "influencer_7",
+    "target": "user_23",
+    "weight": 2
+  },
+  {
+    "source": "influencer_7",
+    "target": "user_34",
+    "weight": 2
+  },
+  {
+    "source": "influencer_7",
+    "target": "user_5",
+    "weight": 2
+  },
+  {
+    "source": "influencer_7",
+    "target": "user_16",
+    "weight": 2
+  },
+  {
+    "source": "influencer_7",
+    "target": "user_13",
+    "weight": 3
+  },
+  {
+    "source": "user_1",
+    "target": "user_20",
+    "weight": 1
+  },
+  {
+    "source": "user_5",
+    "target": "user_21",
+    "weight": 1
+  },
+  {
+    "source": "user_6",
+    "target": "user_28",
+    "weight": 1
+  },
+  {
+    "source": "user_6",
+    "target": "user_20",
+    "weight": 1
+  },
+  {
+    "source": "user_7",
+    "target": "user_20",
+    "weight": 1
+  },
+  {
+    "source": "user_8",
+    "target": "user_30",
+    "weight": 1
+  },
+  {
+    "source": "user_8",
+    "target": "user_10",
+    "weight": 1
+  },
+  {
+    "source": "user_9",
+    "target": "user_38",
+    "weight": 1
+  },
+  {
+    "source": "user_10",
+    "target": "user_18",
+    "weight": 1
+  },
+  {
+    "source": "user_10",
+    "target": "user_26",
+    "weight": 1
+  },
+  {
+    "source": "user_13",
+    "target": "user_30",
+    "weight": 1
+  },
+  {
+    "source": "user_14",
+    "target": "user_39",
+    "weight": 1
+  },
+  {
+    "source": "user_15",
+    "target": "user_22",
+    "weight": 1
+  },
+  {
+    "source": "user_17",
+    "target": "user_23",
+    "weight": 1
+  },
+  {
+    "source": "user_18",
+    "target": "user_20",
+    "weight": 1
+  },
+  {
+    "source": "user_22",
+    "target": "user_32",
+    "weight": 1
+  },
+  {
+    "source": "user_23",
+    "target": "user_36",
+    "weight": 1
+  },
+  {
+    "source": "user_26",
+    "target": "user_28",
+    "weight": 1
+  },
+  {
+    "source": "user_28",
+    "target": "user_37",
+    "weight": 1
+  },
+  {
+    "source": "user_29",
+    "target": "user_33",
+    "weight": 1
+  },
+  {
+    "source": "user_34",
+    "target": "user_36",
+    "weight": 1
+  }
+]

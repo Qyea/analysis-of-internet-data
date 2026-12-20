@@ -1,0 +1,202 @@
+[
+  {
+    "id": "media_1",
+    "role": "hub"
+  },
+  {
+    "id": "media_2",
+    "role": "hub"
+  },
+  {
+    "id": "media_3",
+    "role": "hub"
+  },
+  {
+    "id": "influencer_1",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_2",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_3",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_4",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_5",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_6",
+    "role": "influencer"
+  },
+  {
+    "id": "influencer_7",
+    "role": "influencer"
+  },
+  {
+    "id": "user_1",
+    "role": "user"
+  },
+  {
+    "id": "user_2",
+    "role": "user"
+  },
+  {
+    "id": "user_3",
+    "role": "user"
+  },
+  {
+    "id": "user_4",
+    "role": "user"
+  },
+  {
+    "id": "user_5",
+    "role": "user"
+  },
+  {
+    "id": "user_6",
+    "role": "user"
+  },
+  {
+    "id": "user_7",
+    "role": "user"
+  },
+  {
+    "id": "user_8",
+    "role": "user"
+  },
+  {
+    "id": "user_9",
+    "role": "user"
+  },
+  {
+    "id": "user_10",
+    "role": "user"
+  },
+  {
+    "id": "user_11",
+    "role": "user"
+  },
+  {
+    "id": "user_12",
+    "role": "user"
+  },
+  {
+    "id": "user_13",
+    "role": "user"
+  },
+  {
+    "id": "user_14",
+    "role": "user"
+  },
+  {
+    "id": "user_15",
+    "role": "user"
+  },
+  {
+    "id": "user_16",
+    "role": "user"
+  },
+  {
+    "id": "user_17",
+    "role": "user"
+  },
+  {
+    "id": "user_18",
+    "role": "user"
+  },
+  {
+    "id": "user_19",
+    "role": "user"
+  },
+  {
+    "id": "user_20",
+    "role": "user"
+  },
+  {
+    "id": "user_21",
+    "role": "user"
+  },
+  {
+    "id": "user_22",
+    "role": "user"
+  },
+  {
+    "id": "user_23",
+    "role": "user"
+  },
+  {
+    "id": "user_24",
+    "role": "user"
+  },
+  {
+    "id": "user_25",
+    "role": "user"
+  },
+  {
+    "id": "user_26",
+    "role": "user"
+  },
+  {
+    "id": "user_27",
+    "role": "user"
+  },
+  {
+    "id": "user_28",
+    "role": "user"
+  },
+  {
+    "id": "user_29",
+    "role": "user"
+  },
+  {
+    "id": "user_30",
+    "role": "user"
+  },
+  {
+    "id": "user_31",
+    "role": "user"
+  },
+  {
+    "id": "user_32",
+    "role": "user"
+  },
+  {
+    "id": "user_33",
+    "role": "user"
+  },
+  {
+    "id": "user_34",
+    "role": "user"
+  },
+  {
+    "id": "user_35",
+    "role": "user"
+  },
+  {
+    "id": "user_36",
+    "role": "user"
+  },
+  {
+    "id": "user_37",
+    "role": "user"
+  },
+  {
+    "id": "user_38",
+    "role": "user"
+  },
+  {
+    "id": "user_39",
+    "role": "user"
+  },
+  {
+    "id": "user_40",
+    "role": "user"
+  }
+]
